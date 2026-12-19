@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When Is a Robot Worth Adding?</title>
+  <meta name="description" content="What robots can do is not necessarily what they add to existing training. Interviews with 11 healthcare professionals on robot support in resuscitation training. HRI 2027.">
+  <meta property="og:title" content="When Is a Robot Worth Adding?">
+  <meta property="og:description" content="What robots can do is not necessarily what they add to existing training. HRI 2027.">
+  <meta property="og:image" content="https://byc-sophie.github.io/When-Is-a-Robot-Worth-Adding/static/images/preview.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,700|Noto+Sans:400,400i,700&display=swap">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>When Is a Robot Worth Adding?</h1>
+  <p class="subtitle">An Externalization&ndash;Interpretation Framework for Reasoning About Robot Support and Human Judgment in Resuscitation Training</p>
+  <p class="authors">
+    <span><a href="https://byc-sophie.github.io/">Yuanchen Bai</a><sup>1,2</sup>,</span>
+    <span><a href="https://www.gpioldi.com/">Giuliano Pioldi</a><sup>2</sup>,</span>
+    <span>Tisha Jain<sup>2</sup>,</span>
+    <span><a href="https://www.linkedin.com/in/ruixiang-han-0b23a01a9/">Ruixiang Han</a><sup>1,2</sup>,</span>
+    <span><a href="https://tech.cornell.edu/people/wendy-ju/">Wendy Ju</a><sup>1</sup>,</span>
+    <span><a href="https://laurastegner.com/">Laura Stegner</a><sup>3</sup>,</span>
+    <span><a href="https://tech.cornell.edu/people/angelique-taylor/">Angelique Taylor</a><sup>1,2</sup></span>
+  </p>
+  <p class="affiliations">
+    <span><sup>1</sup>Cornell Tech</span>
+    <span><sup>2</sup>Cornell University</span>
+    <span><sup>3</sup>George Washington University</span>
+  </p>
+  <p class="venue">HRI 2027</p>
+  <div class="buttons">
+    <!-- Replace with the ACM DL link once the paper is published. -->
+    <span class="button disabled" aria-disabled="true">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1h5.5L13 4.5V15H4z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 1v4h4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      Paper (coming soon)
+    </span>
+    <a class="button" href="#interview">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3h12M2 8h12M2 13h8" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+      Interview Materials
+    </a>
+    <a class="button" href="#bibtex">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3 1.5 8 5 13M11 3l3.5 5-3.5 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+      BibTeX
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <!-- Figure 1, as an interactive version -->
+  <section class="teaser">
+    <p class="claim">What robots <strong>can do</strong> is not necessarily what they <strong>add</strong> to existing training.</p>
+
+    <div class="loopfig">
+      <div class="conn top"><div class="path"><span class="label">Support analysis informs value reflection</span></div></div>
+
+      <div class="panel framework-panel">
+        <h3>Characterizing potential robot support</h3>
+        <ol class="procs">
+          <li><strong>Externalization</strong><span>What becomes available for practice?</span></li>
+          <li><strong>Scaffolding</strong><span>How is engagement structured?</span></li>
+          <li><strong>Interpretation &amp; Uptake</strong><span>How do people make sense of and use it?</span></li>
+        </ol>
+        <p class="hj">Human judgment throughout</p>
+        <a class="more" href="#framework">See the framework &darr;</a>
+      </div>
+
+      <div class="panel value-panel">
+        <h3>Reflecting on added value</h3>
+        <div class="compare">
+          <div class="side support">
+            <h4>Potential support opportunities</h4>
+        <details open>
+              <summary><span class="n">1</span><span class="name">Observability</span><span class="q">What could become visible beyond current feedback?</span></summary>
+              <div class="detail">
+                <p>Participants described more specific, reviewable evidence of performance, such as posture cues or traces of long pauses.</p>
+                <blockquote>&ldquo;I would rather have something that&rsquo;s able to give better feedback about CPR.&rdquo;</blockquote>
+              </div>
+            </details>
+            <details>
+              <summary><span class="n">2</span><span class="name">Embodied interaction</span><span class="q">What practice requires physical interaction or guidance at the point of action?</span></summary>
+              <div class="detail">
+                <p>Participants described needs involving hands-on work with equipment or guidance where an action takes place.</p>
+                <blockquote>&ldquo;If it is just videos and things, it&rsquo;s not the same as getting it, touching it, doing it.&rdquo;</blockquote>
+              </div>
+            </details>
+            <details>
+              <summary><span class="n">3</span><span class="name">Repeatable practice</span><span class="q">What interactions could be rehearsed when human role-players are unavailable?</span></summary>
+              <div class="detail">
+                <p>Participants discussed robotic or virtual systems for practicing social, emotional, or decision-making demands outside a full simulation. One participant imagined a family-member stand-in that would keep &ldquo;talking to them the whole time.&rdquo;</p>
+              </div>
+            </details>
+          </div>
+          <div class="side conditions">
+            <h4>Conditions and trade-offs</h4>
+        <details open>
+              <summary><span class="n">4</span><span class="name">Existing alternatives</span><span class="q">Could existing tools or human-led methods meet the same need?</span></summary>
+              <div class="detail">
+                <p>Participants questioned a robot&rsquo;s value when existing tools or simpler approaches already met the need.</p>
+                <blockquote>&ldquo;I don&rsquo;t really need a robot. All I need is a great audiovisual system.&rdquo;</blockquote>
+              </div>
+            </details>
+            <details>
+              <summary><span class="n">5</span><span class="name">Contextual human judgment</span><span class="q">Which observations and responses still require educator interpretation?</span></summary>
+              <div class="detail">
+                <p>Participants saw limits where appropriate responses depended on clinical, interpersonal, or cultural context, as in communication and debriefing.</p>
+                <blockquote>&ldquo;Did I communicate in a way that you heard what I said and it landed?&rdquo;</blockquote>
+              </div>
+            </details>
+            <details>
+              <summary><span class="n">6</span><span class="name">Coordination demands</span><span class="q">Whose work or attention would the robot reduce, add, or redistribute?</span></summary>
+              <div class="detail">
+                <p>Participants described how a robot could add distraction, rigidity, or work, though one saw a programmed mannequin voice letting educators run a simulation without &ldquo;another technician.&rdquo;</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <div class="conn bottom"><div class="path"><span class="label">Contextual comparison refines support choices</span></div></div>
+    </div>
+  </section>
+
+  <section id="abstract">
+    <h2>Abstract</h2>
+    <p class="abstract">As robots become increasingly capable, an important question is not only what they can do, but when their contribution makes adding a robot worthwhile. In healthcare training, prior work has demonstrated robots as tutors, simulated patients, and feedback providers, but offers less guidance for reasoning across a broader training arrangement containing existing methods, human roles, and organizational constraints. We examine this question in resuscitation training through interviews with 11 healthcare professionals. Participants saw value when robots changed what training could make visible, interactive, or repeatable, but questioned their use when simpler alternatives sufficed, contextual judgment remained human, or integration burden outweighed the benefit. We synthesize these findings into an externalization-interpretation framework that characterizes how robot support works: what a robot makes available for practice, how that support is scaffolded, how educators and learners interpret and take it up, and where human judgment enters. Six questions then guide reflection on what that support adds to existing training and the trade-offs it brings. Mechanism analysis shows what a fair comparison must preserve, and contextual comparison in turn informs how support is configured, how roles are allocated, and whether a robot is worth adding.</p>
+  </section>
+
+  <!-- Figure 2, as an interactive version -->
+  <section id="framework">
+    <h2>Externalization&ndash;Interpretation Framework</h2>
+    <p class="intro">Three processes describe how robot support enters training, each with its own boundary. Human judgment shapes all three.</p>
+
+    <div class="fw">
+      <div class="fw-lbl human">Human judgment</div>
+      <div class="box human"><strong>Select what matters</strong>Choose what to make visible or practicable.</div>
+      <div class="box human"><strong>Calibrate support</strong>Decide when to intervene and who should judge.</div>
+      <div class="box human"><strong>Guide interpretation</strong>Connect support to the training context.</div>
+
+      <div class="fw-down"></div><div class="fw-down"><span></span></div><div class="fw-down"><span></span></div><div class="fw-down"><span></span></div>
+
+      <div class="fw-lbl support">Robot support processes</div>
+      <div class="box support next"><strong>Externalization</strong>Make selected aspects of performance visible or bring interactions into practice.</div>
+      <div class="box support next"><strong>Scaffolding</strong>
+        <div class="forms">
+          <span class="form" data-for="cpr"><em>Criterion-linked</em><span>Cue against stable criteria</span></span>
+          <span class="form" data-for="family"><em>Interactional</em><span>Sustain responsive practice</span></span>
+          <span class="form" data-for="none"><em>Reflective</em><span>Save evidence for debrief</span></span>
+        </div>
+      </div>
+      <div class="box support"><strong>Interpretation &amp; Uptake</strong>Educators and learners interpret, question, and use support to guide practice.</div>
+
+      <div class="fw-lbl boundary">Analytical boundaries</div>
+      <div class="box boundary">Representation <b>&ne;</b> full understanding</div>
+      <div class="box boundary">Support <b>&ne;</b> authority to judge</div>
+      <div class="box boundary">Output <b>&ne;</b> educational value</div>
+    </div>
+
+    <h3 class="ex-title">Two illustrative configurations</h3>
+    <p class="ex-note">Conceptual illustrations, not observed deployments. Point to an example to see which scaffolding it uses.</p>
+    <div class="fw ex" data-ex="cpr" tabindex="0">
+      <div class="fw-lbl ex-name">Resuscitation technique</div>
+      <div class="box ex-box next"><strong>Make posture visible</strong>Show the learner&rsquo;s elbow position during practice.</div>
+      <div class="box ex-box next"><strong>Criterion-linked cue</strong>Cue the learner to keep their elbows straight.</div>
+      <div class="box ex-box"><strong>Interpret the cue</strong>The educator and learner discuss how it applies to the attempt.</div>
+    </div>
+    <div class="fw ex" data-ex="family" tabindex="0">
+      <div class="fw-lbl ex-name">Patient&ndash;family communication</div>
+      <div class="box ex-box next"><strong>Enact a family member</strong>The robot plays a distressed relative asking for an update.</div>
+      <div class="box ex-box next"><strong>Interactional rehearsal</strong>The robot responds in character to the learner&rsquo;s explanation.</div>
+      <div class="box ex-box"><strong>Engage with the role-play</strong>Rehearsal depends on learners taking the exchange seriously.</div>
+    </div>
+  </section>
+
+  <section id="interview">
+    <h2>Interview Materials</h2>
+    <p>We conducted needs-first, semi-structured interviews with 11 healthcare professionals involved in resuscitation practice, education, or simulation. After brief background questions about participants&rsquo; roles and experience, each interview covered current training practices and then robot support, alternatives, and comparative value.</p>
+
+    <div class="areas">
+      <div>
+        <h3>Background</h3>
+        <p class="area-desc">Professional roles and experience with resuscitation training.</p>
+        <ul>
+          <li>Have you been involved in emergency, resuscitation, code, or simulation training before?</li>
+          <li>Based on your observation, are there differences between students with different levels of experience?</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Current training practices</h3>
+        <p class="area-desc">Goals and formats, resources, learner and educator roles, institutional variation, and gaps between training and clinical practice.</p>
+        <ul>
+          <li>When you were learning, what parts were most helpful? If you have trained others, what do you usually rely on to teach them?</li>
+          <li>Which parts of resuscitation training are more standardized, and which are more open-ended or experience-based?</li>
+          <li>What is the biggest gap between simulation training and a real code?</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Robot support, alternatives, and comparative value</h3>
+        <p class="area-desc">What useful support could contribute, whether embodiment is needed, whether existing tools or human-led practices could do the same, and what would make adding a robot worthwhile.</p>
+        <ul>
+          <li>Could a robot help evaluate how a learner did?</li>
+          <li>If a learner does something wrong, should the robot point it out right away, or let them finish and give feedback afterward?</li>
+          <li>Would this differ for a team of nurses and for an individual nurse?</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="table-title">Considerations, principles, and sample questions</h3>
+    <table class="principles">
+      <thead>
+        <tr><th scope="col">Consideration</th><th scope="col">Principle</th><th scope="col">Sample questions</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Consideration">Resuscitation training is already established, with its own roles, tools, and routines. Avoid discussing robots apart from what training already provides.<span class="from">From our co-design study (<a href="https://byc-sophie.github.io/Towards-Considerate-Embodied-AI/">CHI 2026</a>)</span></td>
+          <td data-label="Principle"><strong>Start from current practice and needs.</strong> Discuss existing training and unmet needs before robot support.</td>
+          <td data-label="Sample questions"><ul>
+            <li>What training moments feel difficult to teach, learn, practice, or evaluate?</li>
+            <li>Do you still remember your first real resuscitation? What felt different from training?</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td data-label="Consideration">Embodied robots span a fine-grained design space, and people interpret robots in different ways. Avoid assuming one robot form, autonomy level, or capability.<span class="from">From our study of human perception (<a href="https://byc-sophie.github.io/considerate-human-robot-coexistence/">RO-MAN 2026</a>)</span></td>
+          <td data-label="Principle"><strong>Distinguish sensing, computation, physical form, mobility, and social responsiveness.</strong> Compare needs, configurations, and added value for each, with mannequins, sensors, and simulation systems as comparators.</td>
+          <td data-label="Sample questions"><ul>
+            <li>For a given training moment, what should the robot do: teach, observe, give feedback later, or stay silent?</li>
+            <li>Are there circumstances where a robot with a physical body could really add value?</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td data-label="Consideration">Avoid turning the discussion into a yes-or-no answer on whether a robot is needed.<span class="from">From our co-design study (<a href="https://byc-sophie.github.io/Towards-Considerate-Embodied-AI/">CHI 2026</a>)</span></td>
+          <td data-label="Principle"><strong>Stay neutral and ask for conditions and comparisons.</strong> A robot may or may not be needed. Ask under what conditions it would help, and whether existing tools or people could provide the same support.</td>
+          <td data-label="Sample questions"><ul>
+            <li>Could a camera or a sensor do the same? What would the robot add?</li>
+            <li>Based on your experience, are there any circumstances where you think a robot can help?</li>
+            <li>Why might a robot not be needed here?</li>
+          </ul></td>
+        </tr>
+        <tr>
+          <td data-label="Consideration">Participants differ in how familiar they are with robots. Examples can open up their thinking, but avoid steering it toward one answer.<span class="from">From our co-design study (<a href="https://byc-sophie.github.io/Towards-Considerate-Embodied-AI/">CHI 2026</a>)</span></td>
+          <td data-label="Principle"><strong>Offer examples as possibilities.</strong> Give examples and clarify robot capabilities when participants ask or the discussion needs them, for participants to adopt, modify, or reject.</td>
+          <td data-label="Sample questions"><ul>
+            <li>Do you know the robotic crash cart? Do you think something like it could help in training?</li>
+            <li>During a mock code, would it help if a system pointed out where the scenario differs from real life?</li>
+          </ul></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="pdf-link"><a href="static/pdfs/interview-materials.pdf">Download as PDF</a></p>
+  </section>
+
+  <section id="prior-work">
+    <h2>Our Prior Related Work</h2>
+    <p>Our prior related work mentioned in the paper:</p>
+    <ul class="prior">
+      <li>
+        <a class="ptitle" href="https://byc-sophie.github.io/Towards-Considerate-Embodied-AI/">Towards Considerate Embodied AI: Co-Designing Situated Multi-Site Healthcare Robots from Abstract Concepts to High-Fidelity Prototypes</a>
+        <span class="pvenue">CHI 2026</span>
+        <span class="plinks"><a href="https://dl.acm.org/doi/full/10.1145/3772318.3791891">Paper</a> &middot; <a href="https://byc-sophie.github.io/Towards-Considerate-Embodied-AI/">Project page</a></span>
+      </li>
+      <li>
+        <a class="ptitle" href="https://byc-sophie.github.io/considerate-human-robot-coexistence/">Towards Considerate Human-Robot Coexistence: A Dual-Space Framework of Robot Design and Human Perception in Healthcare</a>
+        <span class="pvenue">RO-MAN 2026</span>
+        <span class="plinks"><a href="https://arxiv.org/abs/2604.04374">arXiv</a> &middot; <a href="https://byc-sophie.github.io/considerate-human-robot-coexistence/">Project page</a></span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="bibtex">
+    <h2>BibTeX</h2>
+    <div class="bibtex">
+      <button class="copy" type="button" data-target="bib">Copy</button>
+<pre id="bib">@inproceedings{bai2027worth,
+  title     = {When Is a Robot Worth Adding? An Externalization--Interpretation
+               Framework for Reasoning About Robot Support and Human Judgment
+               in Resuscitation Training},
+  author    = {Bai, Yuanchen and Pioldi, Giuliano and Jain, Tisha and
+               Han, Ruixiang and Ju, Wendy and Stegner, Laura and
+               Taylor, Angelique},
+  booktitle = {Proceedings of the ACM/IEEE International Conference on
+               Human-Robot Interaction (HRI '27)},
+  year      = {2027}
+}</pre>
+    </div>
+  </section>
+
+</main>
+
+<script src="static/js/main.js"></script>
+</body>
+</html>
